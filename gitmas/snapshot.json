@@ -3,7 +3,7 @@
   "login": "3sv1n",
   "accountId": "MDQ6VXNlcjcyMjYwMTg0",
   "year": 2026,
-  "observedOn": "2026-11-27",
+  "observedOn": "2026-11-28",
   "contributionSource": "github-visible",
   "days": [
     {
@@ -1328,6 +1328,10 @@
     },
     {
       "date": "2026-11-27",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
       "count": 0
     }
   ],
