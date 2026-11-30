@@ -2,12 +2,12 @@
   "login": "3sv1n",
   "year": 2026,
   "seed": 1926384147,
-  "contributions": 928,
+  "contributions": 931,
   "activeWeeks": 46,
   "longestStreak": 39,
-  "scale": 0.9289957356964023,
-  "fullness": 0.796162636914152,
-  "twinkle": 0.06,
+  "scale": 0.9291717719925805,
+  "fullness": 0.7963017960415657,
+  "twinkle": 0.08,
   "weeks": [
     {
       "index": 0,
@@ -341,7 +341,7 @@
     {
       "index": 47,
       "startsOn": "2026-11-23",
-      "count": 5,
+      "count": 8,
       "observed": true,
       "longest": false
     },
@@ -385,34 +385,34 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "share": 0.3157894736842105
+      "share": 0.3
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "share": 0.21052631578947367
+      "share": 0.25
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "share": 0.21052631578947367
+      "share": 0.2
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "share": 0.15789473684210525
+      "share": 0.15
     },
     {
       "name": "C",
       "color": "#555555",
-      "share": 0.05263157894736842
+      "share": 0.05
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "share": 0.05263157894736842
+      "share": 0.05
     }
   ],
-  "observedOn": "2026-11-28",
+  "observedOn": "2026-11-29",
   "demo": false
 }
